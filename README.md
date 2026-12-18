@@ -21,6 +21,7 @@
 
 | 作品 | 仓库 | 线上地址 |
 | :--- | :--- | :--- |
+| 字里世界 TYPE ATLAS | [type-atlas](https://github.com/yangfanwudi/type-atlas) | <https://design.vocabfan.online/> |
 | 作品总入口 Hub（19 卡） | [yangfanwudi.github.io](https://github.com/yangfanwudi/yangfanwudi.github.io) | <https://hub.vocabfan.online/> |
 | 数独扫雷主站 | [vocabfan-root](https://github.com/yangfanwudi/vocabfan-root) | <https://vocabfan.online/> |
 | 数独子域 | [sudoku-site](https://github.com/yangfanwudi/sudoku-site) | <https://sudoku.vocabfan.online/> |
