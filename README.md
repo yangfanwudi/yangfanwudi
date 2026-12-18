@@ -45,10 +45,9 @@
 
 ## 工具与实验
 
-- [vocab-app](https://github.com/yangfanwudi/vocab-app) — AI 背单词：闪卡 + SM-2 间隔重复（Next.js + Prisma）· <https://www.vocabfan.online/>
+- **AI 背单词**：闪卡 + SM-2 间隔重复（Next.js + Prisma）· <https://www.vocabfan.online/>
 - [beidanci-site](https://github.com/yangfanwudi/beidanci-site) — AI 背单词早期静态展示页
 - [beamlap](https://github.com/yangfanwudi/beamlap) — 梁鉴 BeamLab：材料力学梁内力训练台 · <https://hub.vocabfan.online/beamlap/>
-- [model-inspector-ai](https://github.com/yangfanwudi/model-inspector-ai) — Vibe Pay：支付宝网页收款 MVP（Next.js 15）
 - [spectral-conv-skill](https://github.com/yangfanwudi/spectral-conv-skill) — Spectral Conv / FNO 模型与算子学习提交
 
 ## 博客
